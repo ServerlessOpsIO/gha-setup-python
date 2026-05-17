@@ -26,7 +26,7 @@ To use this action, add the following step to your workflow:
 ```yaml
 steps:
   - name: Checkout code
-    uses: ServerlessOpsIO/gha-setup-workspace@v1
+    uses: ServerlessOpsIO/gha-setup-workspace@v2
 
   - name: Setup Python environment
     uses: ServerlessOpsIO/gha-setup-python@v1
